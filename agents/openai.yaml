@@ -1,0 +1,4 @@
+interface:
+  display_name: "Molecular Docking Skills"
+  short_description: "Fetch structures, prepare PDBQT files, run Vina, and render publication-style docking figures."
+  default_prompt: "Use $molecular-docking-skills to fetch receptor and ligand structures, prepare PDBQT inputs, run AutoDock Vina, and render publication-style overview plus pocket docking figures."

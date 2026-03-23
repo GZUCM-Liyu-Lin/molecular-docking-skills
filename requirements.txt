@@ -1,0 +1,6 @@
+# Prefer conda for RDKit, Open Babel, and PyMOL when possible.
+meeko
+Pillow
+requests
+rdkit
+

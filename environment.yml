@@ -1,0 +1,14 @@
+name: molecular-docking-skills
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11
+  - rdkit
+  - openbabel
+  - pymol-open-source
+  - pip
+  - pip:
+      - meeko
+      - Pillow
+      - requests
+

@@ -1,0 +1,25 @@
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.DS_Store
+.idea/
+.vscode/
+
+# Generated docking workspaces
+01_inputs/
+02_prepared/
+03_docking/
+04_visualization/
+scripts/renders/
+
+# Generated files
+*.log
+*.pse
+*.png
+*.tif
+*.tiff
+*.mol2
+*.pdbqt
+workflow_summary.json
+render_manifest.csv
